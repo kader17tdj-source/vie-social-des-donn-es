@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page d'accueil GitHub</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            color: #333;
+        }
+        header {
+            background-color: #24292e;
+            color: white;
+            padding: 20px 0;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        main {
+            padding: 50px 20px;
+        }
+        a.button {
+            display: inline-block;
+            margin: 10px;
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        a.button:hover {
+            background-color: #218838;
+        }
+        footer {
+            background-color: #24292e;
+            color: white;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bienvenue sur mon projet GitHub</h1>
+    </header>
+    <main>
+        <p>Découvrez ici mon projet et toutes ses fonctionnalités.</p>
+        <a class="button" href="https://github.com/ton-utilisateur/ton-projet" target="_blank">Voir le projet</a>
+        <a class="button" href="#contact">Contact</a>
+    </main>
+    <footer>
+        &copy; 2025 Abdelkader Tadji
+    </footer>
+</body>
+</html>
